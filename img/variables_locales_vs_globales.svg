@@ -1,0 +1,47 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, monospace">
+  <defs>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+
+  <text x="400" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a2e">Variables locales: cada funcion vive en su propio bloque</text>
+
+  <!-- funcion A -->
+  <rect x="60" y="60" width="300" height="130" rx="6" fill="#eef2ff" stroke="#33415c" stroke-width="1.5"/>
+  <text x="210" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a2e">mostrar_genero_favorito()</text>
+  <rect x="90" y="105" width="240" height="60" rx="4" fill="#ffffff" stroke="#33415c" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="210" y="130" text-anchor="middle" font-size="12" fill="#1a1a2e">local: genero</text>
+  <text x="210" y="150" text-anchor="middle" font-size="12" fill="#1a1a2e">= "Vallenato"</text>
+  <text x="210" y="180" text-anchor="middle" font-size="10.5" fill="#777">desaparece al terminar la funcion</text>
+
+  <!-- funcion B -->
+  <rect x="440" y="60" width="300" height="130" rx="6" fill="#e6f4ea" stroke="#2f6b3f" stroke-width="1.5"/>
+  <text x="590" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a2e">mostrar_genero_actual()</text>
+  <rect x="470" y="105" width="240" height="60" rx="4" fill="#ffffff" stroke="#2f6b3f" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="590" y="130" text-anchor="middle" font-size="12" fill="#1a1a2e">local: genero</text>
+  <text x="590" y="150" text-anchor="middle" font-size="12" fill="#1a1a2e">= "Salsa"</text>
+  <text x="590" y="180" text-anchor="middle" font-size="10.5" fill="#777">desaparece al terminar la funcion</text>
+
+  <!-- no connection -->
+  <line x1="360" y1="125" x2="440" y2="125" stroke="#b23b3b" stroke-width="2"/>
+  <line x1="380" y1="115" x2="400" y2="135" stroke="#b23b3b" stroke-width="2"/>
+  <line x1="400" y1="115" x2="380" y2="135" stroke="#b23b3b" stroke-width="2"/>
+  <text x="400" y="105" text-anchor="middle" font-size="10.5" fill="#b23b3b">sin relacion</text>
+
+  <!-- global -->
+  <text x="400" y="240" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a2e">Una variable global (fuera de toda funcion) si se comparte</text>
+
+  <rect x="290" y="260" width="220" height="60" rx="6" fill="#fdf1e0" stroke="#8a5a17" stroke-width="1.5"/>
+  <text x="400" y="285" text-anchor="middle" font-size="12" fill="#1a1a2e">global: total_reproducciones</text>
+  <text x="400" y="303" text-anchor="middle" font-size="12" fill="#1a1a2e">= 0</text>
+
+  <path d="M 320 260 Q 250 220 210 190" fill="none" stroke="#8a5a17" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow3)"/>
+  <path d="M 480 260 Q 550 220 590 190" fill="none" stroke="#8a5a17" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow3)"/>
+  <text x="400" y="345" text-anchor="middle" font-size="11" fill="#333">ambas funciones pueden leerla y modificarla,</text>
+  <text x="400" y="363" text-anchor="middle" font-size="11" fill="#333">y sigue existiendo mientras el programa corre</text>
+
+  <text x="400" y="410" text-anchor="middle" font-size="11.5" fill="#555">Esta sesion solo usa variables locales. Las globales se retoman mas adelante.</text>
+</svg>

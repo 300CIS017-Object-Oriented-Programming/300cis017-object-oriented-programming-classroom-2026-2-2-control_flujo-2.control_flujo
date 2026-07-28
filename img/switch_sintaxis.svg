@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, sans-serif">
+  <rect x="0" y="0" width="720" height="520" fill="#F4F3F0"/>
+
+  <!-- Barra de titulo -->
+  <rect x="0" y="0" width="720" height="72" rx="10" fill="#1A3C40"/>
+  <rect x="0" y="46" width="720" height="26" fill="#1A3C40"/>
+  <text x="24" y="32" fill="#FFFFFF" font-size="18" font-weight="bold">Como switch evalua interpretar_calificacion</text>
+  <text x="24" y="56" fill="#CBE4E7" font-size="12">Recorre cada case hasta encontrar la coincidencia</text>
+
+  <!-- Bloque de codigo -->
+  <rect x="24" y="96" width="380" height="330" rx="6" fill="#1A1916"/>
+  <text x="44" y="126" fill="#EDF5F6" font-family="Consolas, monospace" font-size="14">switch (calificacion_redondeada) {</text>
+  <text x="60" y="154" fill="#EDF5F6" font-family="Consolas, monospace" font-size="14">case 5:</text>
+  <text x="76" y="178" fill="#9A9690" font-family="Consolas, monospace" font-size="14">return "Excelente";</text>
+
+  <rect x="52" y="192" width="328" height="46" rx="4" fill="#336E74"/>
+  <text x="60" y="212" fill="#EDF5F6" font-family="Consolas, monospace" font-size="14">case 4:</text>
+  <text x="76" y="230" fill="#FFFFFF" font-family="Consolas, monospace" font-size="14">return "Buena";</text>
+
+  <text x="60" y="266" fill="#EDF5F6" font-family="Consolas, monospace" font-size="14">case 3:</text>
+  <text x="76" y="290" fill="#9A9690" font-family="Consolas, monospace" font-size="14">return "Regular";</text>
+
+  <text x="60" y="322" fill="#EDF5F6" font-family="Consolas, monospace" font-size="14">... case 2, case 1</text>
+
+  <text x="60" y="356" fill="#ECA090" font-family="Consolas, monospace" font-size="14">default:</text>
+  <text x="76" y="380" fill="#ECA090" font-family="Consolas, monospace" font-size="14">return "Calificacion invalida";</text>
+
+  <text x="44" y="408" fill="#EDF5F6" font-family="Consolas, monospace" font-size="14">}</text>
+
+  <!-- Anotaciones -->
+  <rect x="424" y="96" width="272" height="82" rx="6" fill="#EDF5F6" stroke="#D0CECC"/>
+  <text x="436" y="118" fill="#1A1916" font-size="13" font-weight="bold">Expresion de control</text>
+  <text x="436" y="138" fill="#1A1916" font-size="12">calificacion_redondeada es el valor</text>
+  <text x="436" y="154" fill="#1A1916" font-size="12">que switch compara contra cada case,</text>
+  <text x="436" y="170" fill="#1A1916" font-size="12">una sola vez.</text>
+
+  <rect x="424" y="192" width="272" height="70" rx="6" fill="#CBE4E7" stroke="#336E74"/>
+  <text x="436" y="214" fill="#1A3C40" font-size="13" font-weight="bold">case 4 coincide aqui</text>
+  <text x="436" y="234" fill="#1A3C40" font-size="12">Si calificacion_redondeada vale 4,</text>
+  <text x="436" y="250" fill="#1A3C40" font-size="12">la ejecucion salta directo a este case.</text>
+
+  <rect x="424" y="276" width="272" height="82" rx="6" fill="#FAF0EE" stroke="#C94030"/>
+  <text x="436" y="298" fill="#8A2018" font-size="13" font-weight="bold">default</text>
+  <text x="436" y="318" fill="#8A2018" font-size="12">Se ejecuta solo si ningun case</text>
+  <text x="436" y="334" fill="#8A2018" font-size="12">coincidio con el valor, el equivalente</text>
+  <text x="436" y="350" fill="#8A2018" font-size="12">al else final de una cadena de if.</text>
+
+  <rect x="424" y="370" width="272" height="56" rx="6" fill="#EDF5F6" stroke="#D0CECC"/>
+  <text x="436" y="392" fill="#1A1916" font-size="13" font-weight="bold">return dentro de cada case</text>
+  <text x="436" y="410" fill="#1A1916" font-size="12">Termina la funcion ahi mismo, por eso</text>
+
+  <!-- Barra de solucion -->
+  <rect x="24" y="444" width="672" height="56" rx="8" fill="#1A3C40"/>
+  <text x="44" y="466" fill="#CBE4E7" font-size="12">interpretar_calificacion(4)</text>
+  <text x="44" y="486" fill="#FFFFFF" font-size="14" font-weight="bold">salta case 5, coincide en case 4, retorna "Buena"</text>
+</svg>
